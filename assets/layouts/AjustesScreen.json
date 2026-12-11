@@ -1,0 +1,61 @@
+{
+"pantalla": "AjustesScreen",
+"musicaPantalla": "music/menu_beta.ogg",
+"elementos": [
+	{
+		"nombre": "TITULO_AJUSTES",
+		"x": 63,
+		"y": 583,
+		"ancho": 345,
+		"alto": 67,
+		"soportaTexto": true,
+		"texto": "AJUSTES",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 82
+	},
+	{
+		"nombre": "BTN_VOLUMEN",
+		"x": 490,
+		"y": 440,
+		"ancho": 300,
+		"alto": 50,
+		"soportaTexto": true,
+		"texto": "VOLUMEN MUSICA: 100%",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"alineacion": 1
+	},
+	{
+		"nombre": "BTN_VSYNC",
+		"x": 490,
+		"y": 370,
+		"ancho": 300,
+		"alto": 50,
+		"soportaTexto": true,
+		"texto": "VSYNC: ACTIVADO",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"alineacion": 1
+	},
+	{
+		"nombre": "BTN_PANTALLA",
+		"x": 491,
+		"y": 300,
+		"ancho": 300,
+		"alto": 50,
+		"soportaTexto": true,
+		"texto": "MODO: VENTANA",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"alineacion": 1
+	},
+	{
+		"nombre": "BTN_VOLVER",
+		"x": 30,
+		"y": 32,
+		"ancho": 200,
+		"alto": 50,
+		"soportaTexto": true,
+		"texto": "VOLVER",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"alineacion": 1
+	}
+]
+}

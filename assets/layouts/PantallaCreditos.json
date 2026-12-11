@@ -1,0 +1,139 @@
+{
+"pantalla": "PantallaCreditos",
+"musicaPantalla": "music/menu_beta.ogg",
+"elementos": [
+	{
+		"nombre": "BTN_VOLVER",
+		"x": 30,
+		"y": 32,
+		"ancho": 200,
+		"alto": 50,
+		"soportaTexto": true,
+		"texto": "VOLVER",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"alineacion": 1
+	},
+	{
+		"nombre": "TEXTO_EXTRA_3",
+		"x": 765,
+		"y": 703,
+		"ancho": 371,
+		"alto": 64,
+		"soportaTexto": true,
+		"texto": "¡GRACIAS POR JUGAR!",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 32,
+		"colorHex": "00FFFFFF",
+		"alineacion": 1
+	},
+	{
+		"nombre": "TEXTO_EXTRA_5",
+		"x": 844,
+		"y": 626,
+		"ancho": 217,
+		"alto": 46,
+		"soportaTexto": true,
+		"texto": "Desarrollado por:",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"colorHex": "BFBFBFFF",
+		"alineacion": 1
+	},
+	{
+		"nombre": "TEXTO_EXTRA_6",
+		"x": 874,
+		"y": 397,
+		"ancho": 158,
+		"alto": 46,
+		"soportaTexto": true,
+		"texto": "Axel Estevez",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"alineacion": 1
+	},
+	{
+		"nombre": "TEXTO_EXTRA_7",
+		"x": 859,
+		"y": 541,
+		"ancho": 184,
+		"alto": 45,
+		"soportaTexto": true,
+		"texto": "Alan Haro Rizo",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"alineacion": 1
+	},
+	{
+		"nombre": "TEXTO_EXTRA_8",
+		"x": 875,
+		"y": 356,
+		"ancho": 155,
+		"alto": 41,
+		"soportaTexto": true,
+		"texto": "Johan Flores",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"alineacion": 1
+	},
+	{
+		"nombre": "TEXTO_EXTRA_9",
+		"x": 862,
+		"y": 316,
+		"ancho": 180,
+		"alto": 41,
+		"soportaTexto": true,
+		"texto": "Nirvana Mercado",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"alineacion": 1
+	},
+	{
+		"nombre": "TEXTO_EXTRA_10",
+		"x": 862,
+		"y": 443,
+		"ancho": 183,
+		"alto": 46,
+		"soportaTexto": true,
+		"texto": "Armando Correa",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"alineacion": 1
+	},
+	{
+		"nombre": "TEXTO_EXTRA_11",
+		"x": 880,
+		"y": 492,
+		"ancho": 143,
+		"alto": 48,
+		"soportaTexto": true,
+		"texto": "Angel Muñoz",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"alineacion": 1
+	},
+	{
+		"nombre": "TEXTO_EXTRA_12",
+		"x": 857,
+		"y": 128,
+		"ancho": 180,
+		"alto": 49,
+		"soportaTexto": true,
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"colorHex": "00FFFFFF",
+		"alineacion": 1
+	},
+	{
+		"nombre": "TEXTO_EXTRA_13",
+		"x": 554,
+		"y": 68,
+		"ancho": 820,
+		"alto": 56,
+		"soportaTexto": true,
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"colorHex": "BFBFBFFF",
+		"alineacion": 1,
+		"wrapActivo": true
+	}
+]
+}

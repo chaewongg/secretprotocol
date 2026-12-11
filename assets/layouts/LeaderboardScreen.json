@@ -1,0 +1,44 @@
+{
+"pantalla": "LeaderboardScreen",
+"musicaPantalla": "music/menu_beta.ogg",
+"elementos": [
+	{
+		"nombre": "FONDO",
+		"ancho": 1920,
+		"alto": 1080,
+		"tamanoFuente": 16
+	},
+	{
+		"nombre": "TITULO",
+		"y": 940,
+		"ancho": 1920,
+		"alto": 75,
+		"soportaTexto": true,
+		"texto": "CLASIFICACIÓN COMPETITIVA - TOP 10",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 56,
+		"alineacion": 1
+	},
+	{
+		"nombre": "TABLA",
+		"x": 240,
+		"y": 815,
+		"ancho": 1440,
+		"alto": 48,
+		"tamanoFuente": 16,
+		"colorHex": "F24CD8FF"
+	},
+	{
+		"nombre": "BTN_MENU",
+		"x": 240,
+		"y": 65,
+		"ancho": 320,
+		"alto": 60,
+		"soportaTexto": true,
+		"texto": "MENÚ PRINCIPAL",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 28,
+		"alineacion": 1
+	}
+]
+}

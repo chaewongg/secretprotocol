@@ -1,0 +1,155 @@
+{
+"pantalla": "MenuPrincipalScreen",
+"musicaPantalla": "music/menu_release.ogg",
+"elementos": [
+	{
+		"nombre": "FONDO_MENU",
+		"ancho": 2007,
+		"alto": 1132
+	},
+	{
+		"nombre": "LOGO_MENU",
+		"x": 136,
+		"y": 863,
+		"ancho": 523,
+		"alto": 111
+	},
+	{
+		"nombre": "JUGAR",
+		"x": 155,
+		"y": 701,
+		"ancho": 118,
+		"alto": 55,
+		"soportaTexto": true,
+		"texto": "JUGAR",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 40,
+		"alineacion": 1
+	},
+	{
+		"nombre": "LEADERBOARD",
+		"x": 155,
+		"y": 657,
+		"ancho": 192,
+		"alto": 46,
+		"soportaTexto": true,
+		"texto": "CLASIFICACION",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 24,
+		"alineacion": 1
+	},
+	{
+		"nombre": "AJUSTES",
+		"x": 155,
+		"y": 602,
+		"ancho": 104,
+		"alto": 56,
+		"soportaTexto": true,
+		"texto": "AJUSTES",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 24,
+		"alineacion": 1
+	},
+	{
+		"nombre": "CREDITOS",
+		"x": 155,
+		"y": 557,
+		"ancho": 177,
+		"alto": 46,
+		"soportaTexto": true,
+		"texto": "VER CREDITOS",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 24,
+		"alineacion": 1
+	},
+	{
+		"nombre": "SALIR",
+		"x": 155,
+		"y": 507,
+		"ancho": 285,
+		"alto": 51,
+		"soportaTexto": true,
+		"texto": "SALIR AL ESCRITORIO",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 24,
+		"alineacion": 1
+	},
+	{
+		"nombre": "TARJETA_AVENTURA",
+		"x": 430,
+		"y": 305,
+		"ancho": 480,
+		"alto": 530
+	},
+	{
+		"nombre": "TARJETA_COMPETITIVO",
+		"x": 1010,
+		"y": 305,
+		"ancho": 480,
+		"alto": 530
+	},
+	{
+		"nombre": "VOLVER_MODO",
+		"x": 117,
+		"y": 107,
+		"ancho": 160,
+		"alto": 52,
+		"soportaTexto": true,
+		"texto": "VOLVER",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 28,
+		"alineacion": 1
+	},
+	{
+		"nombre": "BUILD",
+		"x": 910,
+		"y": 2,
+		"ancho": 98,
+		"alto": 47,
+		"soportaTexto": true,
+		"texto": "build 0.8",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 14,
+		"colorHex": "7F7F7FFF",
+		"alineacion": 1
+	},
+	{
+		"nombre": "TEXTO_EXTRA_1",
+		"x": 1574,
+		"y": 345,
+		"ancho": 76,
+		"alto": 47,
+		"soportaTexto": true,
+		"texto": "AVISO",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 24,
+		"colorHex": "00FFFFFF",
+		"alineacion": 1
+	},
+	{
+		"nombre": "TEXTO_EXTRA_3",
+		"x": 1400,
+		"y": 178,
+		"ancho": 429,
+		"alto": 148,
+		"soportaTexto": true,
+		"texto": "La música utilizada en este proyecto\nsolo tiene fines demostrativos y no se\npretende lucrar con ella.\n\nEl juego está en fase beta, por lo que\npuede contener errores.",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 18,
+		"colorHex": "BFBFBFFF",
+		"wrapActivo": true
+	},
+	{
+		"nombre": "TEXTO_EXTRA_4",
+		"x": 1075,
+		"y": 133,
+		"ancho": 764,
+		"alto": 50,
+		"soportaTexto": true,
+		"texto": "\n",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"colorHex": "BFBFBFFF",
+		"wrapActivo": true
+	}
+]
+}

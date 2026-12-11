@@ -1,0 +1,51 @@
+[
+{
+	class: prototipo.naves.escuela.RegistroPuntajes
+	nickname: YUQI
+	puntaje: 170350
+	nave: KAIRAX
+	mapa: MAP 5K
+	enemigosEliminados: 403
+	nucleoDestruido: true
+}
+{
+	class: prototipo.naves.escuela.RegistroPuntajes
+	nickname: prueba
+	puntaje: 70982
+	nave: AEGIS09
+	mapa: MAP 5K
+	enemigosEliminados: 161
+}
+{
+	class: prototipo.naves.escuela.RegistroPuntajes
+	nickname: gggfd
+	puntaje: 64322
+	nave: KAIRAX
+	mapa: MAP 5K
+	enemigosEliminados: 164
+}
+{
+	class: prototipo.naves.escuela.RegistroPuntajes
+	nickname: hgjhgjhgjkh
+	puntaje: 52105
+	nave: SERAPHM12
+	mapa: MAP 5K
+	enemigosEliminados: 202
+}
+{
+	class: prototipo.naves.escuela.RegistroPuntajes
+	nickname: prueba
+	puntaje: 14026
+	nave: SERAPHM12
+	mapa: MAP 5K
+	enemigosEliminados: 44
+}
+{
+	class: prototipo.naves.escuela.RegistroPuntajes
+	nickname: gtgt
+	puntaje: 2346
+	nave: SERAPHM12
+	mapa: MAP 5K
+	enemigosEliminados: 12
+}
+]

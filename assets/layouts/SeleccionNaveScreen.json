@@ -1,0 +1,191 @@
+{
+"pantalla": "SeleccionNaveScreen",
+"musicaPantalla": "music/ship_sel.ogg",
+"elementos": [
+	{
+		"nombre": "TITULO",
+		"x": 80,
+		"y": 917,
+		"ancho": 650,
+		"alto": 90,
+		"soportaTexto": true,
+		"texto": "ELIGE TU NAVE",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 82
+	},
+	{
+		"nombre": "KAIRAX",
+		"x": 71,
+		"y": 712,
+		"ancho": 165,
+		"alto": 43,
+		"soportaTexto": true,
+		"texto": "KAIRAX",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 46,
+		"alineacion": 1
+	},
+	{
+		"nombre": "KAIRAX_Q",
+		"x": 69,
+		"y": 642,
+		"ancho": 480,
+		"alto": 43,
+		"soportaTexto": true,
+		"texto": "Q: Distorsión temporal",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"colorHex": "BFBFBFFF"
+	},
+	{
+		"nombre": "KAIRAX_SHIFT",
+		"x": 70,
+		"y": 602,
+		"ancho": 260,
+		"alto": 40,
+		"soportaTexto": true,
+		"texto": "Shift: Destello",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"colorHex": "BFBFBFFF"
+	},
+	{
+		"nombre": "KAIRAX_E",
+		"x": 70,
+		"y": 561,
+		"ancho": 260,
+		"alto": 40,
+		"soportaTexto": true,
+		"texto": "E: Rebobinado",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 24,
+		"colorHex": "BFBFBFFF"
+	},
+	{
+		"nombre": "AEGIS",
+		"x": 70,
+		"y": 477,
+		"ancho": 220,
+		"alto": 48,
+		"soportaTexto": true,
+		"texto": "AEGIS-09",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 46,
+		"alineacion": 1
+	},
+	{
+		"nombre": "AEGIS_Q",
+		"x": 71,
+		"y": 429,
+		"ancho": 260,
+		"alto": 40,
+		"soportaTexto": true,
+		"texto": "Q: Impacto de Asedio",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"colorHex": "BFBFBFFF"
+	},
+	{
+		"nombre": "AEGIS_SHIFT",
+		"x": 71,
+		"y": 390,
+		"ancho": 260,
+		"alto": 40,
+		"soportaTexto": true,
+		"texto": "Shift: Sobrecarga",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"colorHex": "BFBFBFFF"
+	},
+	{
+		"nombre": "AEGIS_E",
+		"x": 71,
+		"y": 350,
+		"ancho": 260,
+		"alto": 40,
+		"soportaTexto": true,
+		"texto": "E: Matriz de Defensa",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"colorHex": "BFBFBFFF"
+	},
+	{
+		"nombre": "SERAPH",
+		"x": 70,
+		"y": 270,
+		"ancho": 275,
+		"alto": 48,
+		"soportaTexto": true,
+		"texto": "SERAPHM-12",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 46,
+		"alineacion": 1
+	},
+	{
+		"nombre": "SERAPH_Q",
+		"x": 71,
+		"y": 222,
+		"ancho": 340,
+		"alto": 40,
+		"soportaTexto": true,
+		"texto": "Q: Armageddon",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"colorHex": "BFBFBFFF",
+		"wrapActivo": true
+	},
+	{
+		"nombre": "SERAPH_SHIFT",
+		"x": 71,
+		"y": 183,
+		"ancho": 340,
+		"alto": 40,
+		"soportaTexto": true,
+		"texto": "Shift: Proyección pirómana",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"colorHex": "BFBFBFFF"
+	},
+	{
+		"nombre": "SERAPH_E",
+		"x": 71,
+		"y": 143,
+		"ancho": 340,
+		"alto": 40,
+		"soportaTexto": true,
+		"texto": "E: Rafaga letal",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 22,
+		"colorHex": "BFBFBFFF"
+	},
+	{
+		"nombre": "INICIAR",
+		"x": 1093,
+		"y": 53,
+		"ancho": 775,
+		"alto": 142,
+		"soportaTexto": true,
+		"texto": "DESPLEGAR",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"tamanoFuente": 80,
+		"alineacion": 1
+	},
+	{
+		"nombre": "VOLVER",
+		"x": 72,
+		"y": 49,
+		"ancho": 200,
+		"alto": 50,
+		"soportaTexto": true,
+		"texto": "VOLVER",
+		"rutaFuente": "HUD/HealthBar/unispace_bd.ttf",
+		"alineacion": 1
+	},
+	{
+		"nombre": "VISOR_DEMO",
+		"x": 1262,
+		"y": 414,
+		"ancho": 478,
+		"alto": 478
+	}
+]
+}

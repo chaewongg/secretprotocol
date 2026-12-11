@@ -1,0 +1,29 @@
+{
+"HUD_MODULO_HABILIDADES": {
+	"class": "com.secretprotocol.utilities.EditorLayoutF5$DatosElemento",
+	"id": "HUD_MODULO_HABILIDADES",
+	"x": 882,
+	"y": 75,
+	"ancho": 372,
+	"alto": 111,
+	"modificado": true
+},
+"HUD_BARRA_SALUD": {
+	"class": "com.secretprotocol.utilities.EditorLayoutF5$DatosElemento",
+	"id": "HUD_BARRA_SALUD",
+	"x": 24,
+	"y": 605,
+	"ancho": 331.5,
+	"alto": 58,
+	"modificado": true
+},
+"HUD_BARRA_COMBUSTIBLE_AEGIS": {
+	"class": "com.secretprotocol.utilities.EditorLayoutF5$DatosElemento",
+	"id": "HUD_BARRA_COMBUSTIBLE_AEGIS",
+	"x": 195,
+	"y": 606,
+	"ancho": 240,
+	"alto": 52,
+	"modificado": true
+}
+}

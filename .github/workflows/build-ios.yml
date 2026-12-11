@@ -1,0 +1,29 @@
+name: Compilar IPA para iOS
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    runs-on: macos-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Dar permisos a gradlew
+        run: chmod +x gradlew
+
+      - name: Generar IPA sin firma de Apple Developer
+        run: ./gradlew :ios:createIPA -Probovm.iosSkipSigning=true
+
+      - name: Subir archivo IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: SecretProtocol-iOS
+          path: ios/build/robovm/*.ipa
